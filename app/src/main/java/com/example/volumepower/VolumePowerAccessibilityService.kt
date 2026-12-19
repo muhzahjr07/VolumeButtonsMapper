@@ -1,10 +1,10 @@
 package risk.tech.volumebuttons
 
 import android.accessibilityservice.AccessibilityService
-import android.app.ActivityManager
 import android.app.NotificationManager
 import android.content.Context
 import android.content.Intent
+import androidx.core.content.ContextCompat
 import android.hardware.camera2.CameraManager
 import android.media.AudioManager
 import android.media.session.MediaSession
@@ -99,7 +99,12 @@ class VolumePowerAccessibilityService : AccessibilityService() {
             addAction(Intent.ACTION_SCREEN_OFF)
             addAction(Intent.ACTION_SCREEN_ON)
         }
-        registerReceiver(screenStateReceiver, filter)
+        ContextCompat.registerReceiver(
+            this,
+            screenStateReceiver,
+            filter,
+            ContextCompat.RECEIVER_NOT_EXPORTED
+        )
     }
 
     override fun onDestroy() {
