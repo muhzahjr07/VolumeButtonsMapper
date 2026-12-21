@@ -4,10 +4,15 @@
   <img src="assets/logo/lush_green.png" alt="Volume Buttons Mapper Logo" width="160" height="160" />
   <h3>Transform Your Physical Volume Keys into Powerful System Shortcuts</h3>
 
-  [![Android](https://img.shields.io/badge/Android-10.0%2B-BrightGreen.svg?style=flat-square&logo=android)](https://developer.android.com)
-  [![Kotlin](https://img.shields.io/badge/Kotlin-1.8.10-blue.svg?style=flat-square&logo=kotlin)](https://kotlinlang.org)
+  [![Google Play](https://img.shields.io/badge/Google_Play-Download-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=risk.tech.volumebuttons)
+  [![Android](https://img.shields.io/badge/Android-9.0%2B-BrightGreen.svg?style=flat-square&logo=android)](https://developer.android.com)
+  [![Kotlin](https://img.shields.io/badge/Kotlin-2.x-blue.svg?style=flat-square&logo=kotlin)](https://kotlinlang.org)
   [![Material Design](https://img.shields.io/badge/Material%20Design-Glassmorphic-violet.svg?style=flat-square)](https://m3.material.io)
   [![Accessibility Service](https://img.shields.io/badge/Accessibility-Compliant-success.svg?style=flat-square)](#privacy--accessibility-service-compliance)
+
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=risk.tech.volumebuttons"><strong>Get it on Google Play →</strong></a>
+  </p>
 
 </div>
 
