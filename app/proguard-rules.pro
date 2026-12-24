@@ -6,6 +6,7 @@
 -keep class risk.tech.volumebuttons.MainActivity { *; }
 -keep class risk.tech.volumebuttons.SplashActivity { *; }
 -keep class risk.tech.volumebuttons.VolumePowerAccessibilityService { *; }
+-keep class risk.tech.volumebuttons.VolumeMapperTileService { *; }
 
 # Keep Fragments instantiated via FragmentManager / Preference XML
 -keep class * extends androidx.fragment.app.Fragment {

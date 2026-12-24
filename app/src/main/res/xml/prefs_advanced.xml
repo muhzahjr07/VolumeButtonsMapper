@@ -2,47 +2,97 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <PreferenceCategory 
-        app:title="Advanced Options"
+    <PreferenceCategory
+        app:title="Smart Automatic Bypass"
         app:layout="@layout/preference_category_glassmorphic">
 
-        <Preference
-            app:key="open_accessibility"
-            app:title="Accessibility Settings"
-            app:summary="Open device settings to manage the Volume Buttons Mapper service"
+        <SwitchPreferenceCompat
+            app:key="bypass_in_call"
+            app:title="Bypass During Phone Calls"
+            app:summary="Restore normal volume control during calls &amp; VoIP chats"
+            app:defaultValue="true"
+            app:layout="@layout/preference_glassmorphic" />
+
+        <SwitchPreferenceCompat
+            app:key="bypass_camera"
+            app:title="Bypass While Camera Is Open"
+            app:summary="Let volume buttons act as camera shutter inside camera apps"
+            app:defaultValue="true"
+            app:layout="@layout/preference_glassmorphic" />
+
+        <SwitchPreferenceCompat
+            app:key="bypass_alarm"
+            app:title="Bypass While Alarm / Clock Is Open"
+            app:summary="Keep native volume snooze/dismiss behavior for alarms"
+            app:defaultValue="true"
+            app:layout="@layout/preference_glassmorphic" />
+
+        <SwitchPreferenceCompat
+            app:key="pocket_detection"
+            app:title="Pocket Protection (Proximity Sensor)"
+            app:summary="Block screen-off triggers when phone is covered in your pocket"
+            app:defaultValue="true"
             app:layout="@layout/preference_glassmorphic" />
 
         <SwitchPreferenceCompat
             app:key="bypass_volume_dialog"
-            app:title="Bypass while Volume Panel is Open"
-            app:summary="Temporarily disable custom actions when the system volume dialog is visible"
+            app:title="Bypass While Volume Panel Is Open"
+            app:summary="Temporarily disable custom actions when the system volume slider is visible"
             app:defaultValue="false"
             app:layout="@layout/preference_glassmorphic" />
+    </PreferenceCategory>
 
-       <Preference
+    <PreferenceCategory
+        app:title="Permissions &amp; Service Status"
+        app:layout="@layout/preference_category_glassmorphic">
+
+        <Preference
+            app:key="open_accessibility"
+            app:title="Accessibility Service"
+            app:summary="Checking status..."
+            app:layout="@layout/preference_glassmorphic" />
+
+        <Preference
             app:key="open_camera_perm"
             app:title="Camera Permission"
-            app:summary="Required for the flashlight feature"
+            app:summary="Checking status..."
             app:layout="@layout/preference_glassmorphic" />
 
         <Preference
             app:key="open_dnd_perm"
             app:title="Do Not Disturb Access"
-            app:summary="Required for the DND toggle feature"
+            app:summary="Checking status..."
             app:layout="@layout/preference_glassmorphic" />
-        
+
         <Preference
             app:key="open_write_settings_perm"
-            app:title="Modify System Settings Permission"
-            app:summary="Required for screen brightness and auto-rotate features"
+            app:title="Modify System Settings"
+            app:summary="Checking status..."
             app:layout="@layout/preference_glassmorphic" />
 
         <Preference
             app:key="open_bluetooth_perm"
             app:title="Bluetooth Permission"
-            app:summary="Required for direct Bluetooth toggle feature"
+            app:summary="Checking status..."
             app:layout="@layout/preference_glassmorphic" />
-        
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Backup &amp; Reset"
+        app:layout="@layout/preference_category_glassmorphic">
+
+        <Preference
+            app:key="backup_export"
+            app:title="📤 Export Settings &amp; Profiles (JSON)"
+            app:summary="Save all mappings, profiles, and macros to a portable backup file"
+            app:layout="@layout/preference_glassmorphic" />
+
+        <Preference
+            app:key="backup_import"
+            app:title="📥 Restore Settings from Backup"
+            app:summary="Import a previously exported JSON backup file"
+            app:layout="@layout/preference_glassmorphic" />
+
         <Preference
             app:key="reset_defaults"
             app:title="Reset to Default"

@@ -16,7 +16,7 @@
     </queries>
 
     <application
-        android:allowBackup="false"
+        android:allowBackup="true"
         android:icon="@mipmap/ic_logo_lush_green_adaptive"
         android:roundIcon="@mipmap/ic_logo_lush_green_adaptive"
         android:label="@string/app_name"
@@ -141,7 +141,7 @@
 
         <activity
             android:name=".MainActivity"
-            android:exported="true" />
+            android:exported="false" />
 
         <service
             android:name=".VolumePowerAccessibilityService"
@@ -155,6 +155,17 @@
             <meta-data
                 android:name="android.accessibilityservice"
                 android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <service
+            android:name=".VolumeMapperTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_logo_lush_green"
+            android:label="Volume Mapper"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
         </service>
 
     </application>

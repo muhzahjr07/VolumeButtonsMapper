@@ -7,16 +7,56 @@
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:orientation="vertical"
         android:padding="16dp"
         android:clipToPadding="false">
+
+        <!-- Active Profile & Live Button Tester Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_active_profile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="#3300E676"
+            app:strokeWidth="1.5dp"
+            app:strokeColor="#AA00E676">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/text_active_profile_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎛️ Default Profile"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"/>
+
+                <TextView
+                    android:id="@+id/text_live_tester"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Live Button Tester: Press Vol Up, Vol Down, or Both to test gestures live."
+                    android:textSize="13sp"
+                    android:textColor="#E0FFFFFF"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
 
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/card_vol_up"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="14dp"
             app:cardCornerRadius="20dp"
             app:cardElevation="0dp"
             android:clickable="true"
@@ -29,21 +69,21 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="24dp">
-                
+                android:padding="22dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Volume Up Configuration"
-                    android:textSize="20sp"
+                    android:text="🔼 Volume Up Configuration"
+                    android:textSize="19sp"
                     android:textStyle="bold"
                     android:textColor="?android:attr/textColorPrimary"/>
-                    
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Set actions for single, double, and long press of the Volume Up button."
+                    android:layout_marginTop="6dp"
+                    android:text="Single, double, triple, long press &amp; full screen-off triggers."
                     android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -52,7 +92,7 @@
             android:id="@+id/card_vol_down"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="14dp"
             app:cardCornerRadius="20dp"
             app:cardElevation="0dp"
             android:clickable="true"
@@ -65,21 +105,129 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="24dp">
-                
+                android:padding="22dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Volume Down Configuration"
-                    android:textSize="20sp"
+                    android:text="🔽 Volume Down Configuration"
+                    android:textSize="19sp"
                     android:textStyle="bold"
                     android:textColor="?android:attr/textColorPrimary"/>
-                    
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Set actions for single, double, and long press of the Volume Down button."
+                    android:layout_marginTop="6dp"
+                    android:text="Single, double, triple, long press &amp; full screen-off triggers."
+                    android:textColor="?android:attr/textColorSecondary"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_combos_timing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="#26FFFFFF"
+            app:strokeWidth="1dp"
+            app:strokeColor="#80FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏱️ Combos, Timing &amp; Smart Controls"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Vol Up+Down chord, custom thresholds, media-playing rules, torch &amp; doomscroll tuning."
+                    android:textColor="?android:attr/textColorSecondary"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_profiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="#26FFFFFF"
+            app:strokeWidth="1dp"
+            app:strokeColor="#80FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🧩 Profiles &amp; Per-App Rules"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Auto-switch rules per app (e.g. Doomscroll only in Reels/Kindle) &amp; exclude games/camera."
+                    android:textColor="?android:attr/textColorSecondary"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_macros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="#26FFFFFF"
+            app:strokeWidth="1dp"
+            app:strokeColor="#80FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚡ Multi-Action Macros"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Chain multiple actions together with a single press."
                     android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -88,7 +236,7 @@
             android:id="@+id/card_haptics"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="14dp"
             app:cardCornerRadius="20dp"
             app:cardElevation="0dp"
             android:clickable="true"
@@ -101,20 +249,20 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="24dp">
-                
+                android:padding="22dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Haptics &amp; Feedback"
-                    android:textSize="20sp"
+                    android:text="📳 Haptics &amp; Feedback"
+                    android:textSize="19sp"
                     android:textStyle="bold"
                     android:textColor="?android:attr/textColorPrimary"/>
-                    
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="6dp"
                     android:text="Configure vibration duration and intensity for button presses."
                     android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
@@ -124,7 +272,7 @@
             android:id="@+id/card_themes"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="14dp"
             app:cardCornerRadius="20dp"
             app:cardElevation="0dp"
             android:clickable="true"
@@ -137,21 +285,21 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="24dp">
-                
+                android:padding="22dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Themes &amp; Backgrounds"
-                    android:textSize="20sp"
+                    android:text="🎨 Themes &amp; App Icons"
+                    android:textSize="19sp"
                     android:textStyle="bold"
                     android:textColor="?android:attr/textColorPrimary"/>
-                    
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Customize background colors and gradients to match the glassy look."
+                    android:layout_marginTop="6dp"
+                    android:text="Customize gradients, OLED dark themes, and dynamic launcher icons."
                     android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -160,7 +308,7 @@
             android:id="@+id/card_advanced"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="14dp"
             app:cardCornerRadius="20dp"
             app:cardElevation="0dp"
             android:clickable="true"
@@ -173,39 +321,34 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="24dp">
-                
+                android:padding="22dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Advanced Options"
-                    android:textSize="20sp"
+                    android:text="🛡️ Smart Bypass, Permissions &amp; Backup"
+                    android:textSize="19sp"
                     android:textStyle="bold"
                     android:textColor="?android:attr/textColorPrimary"/>
-                    
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Reset settings to default and manage core app behavior."
+                    android:layout_marginTop="6dp"
+                    android:text="Call/camera/pocket protection, live permission status &amp; JSON backup."
                     android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <Space
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1" />
-
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="24dp"
             android:layout_marginBottom="16dp"
             android:text="Developed by Risk Technologies © 2026 All Rights Reserved"
             android:textAlignment="center"
             android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
+            android:textSize="13sp" />
 
     </LinearLayout>
 </ScrollView>

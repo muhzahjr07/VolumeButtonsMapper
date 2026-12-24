@@ -6,4 +6,5 @@
     android:canRetrieveWindowContent="true"
     android:canPerformGestures="true"
     android:canRequestFilterKeyEvents="true"
+    android:isAccessibilityTool="false"
     android:description="@string/accessibility_service_description" />

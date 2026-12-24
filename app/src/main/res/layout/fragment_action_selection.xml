@@ -8,11 +8,29 @@
         android:id="@+id/text_title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="24dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="10dp"
         android:text="Select Action"
-        android:textSize="24sp"
+        android:textSize="22sp"
         android:textStyle="bold"
         android:textColor="?android:attr/textColorPrimary"/>
+
+    <EditText
+        android:id="@+id/edit_search_action"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:background="#26FFFFFF"
+        android:hint="🔍 Search actions, toggles, macros..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#99FFFFFF"
+        android:padding="14dp"
+        android:singleLine="true"
+        android:inputType="text" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -26,8 +44,6 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:padding="16dp"
-            android:clipToPadding="false">
-            <!-- Dynamically populated -->
-        </LinearLayout>
+            android:clipToPadding="false" />
     </ScrollView>
 </LinearLayout>

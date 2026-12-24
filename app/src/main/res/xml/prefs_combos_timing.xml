@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:title="Simultaneous Chord (Vol Up + Vol Down)"
+        app:layout="@layout/preference_category_glassmorphic">
+
+        <SwitchPreferenceCompat
+            app:key="combo_enable"
+            app:title="Enable Vol Up + Vol Down Combo"
+            app:summary="Press both volume buttons together to trigger a dedicated shortcut"
+            app:defaultValue="false"
+            app:layout="@layout/preference_glassmorphic" />
+
+        <Preference
+            app:key="combo_both_press"
+            app:dependency="combo_enable"
+            app:title="Vol Up + Down • Tap Together"
+            app:summary="No Action"
+            app:layout="@layout/preference_glassmorphic" />
+
+        <Preference
+            app:key="combo_both_long"
+            app:dependency="combo_enable"
+            app:title="Vol Up + Down • Hold Together"
+            app:summary="No Action"
+            app:layout="@layout/preference_glassmorphic" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Smart Conditional Rules"
+        app:layout="@layout/preference_category_glassmorphic">
+
+        <SwitchPreferenceCompat
+            app:key="media_conditional_enable"
+            app:title="Smart Media Skip on Long Press"
+            app:summary="When music is playing, Long-Press Vol Up/Down skips Next/Prev track automatically"
+            app:defaultValue="false"
+            app:layout="@layout/preference_glassmorphic" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Gesture Timing Tuning"
+        app:layout="@layout/preference_category_glassmorphic">
+
+        <SeekBarPreference
+            app:key="timing_long_press_ms"
+            app:title="Long Press Threshold (ms)"
+            app:summary="500 ms"
+            android:max="1200"
+            app:min="200"
+            app:seekBarIncrement="50"
+            app:showSeekBarValue="true"
+            app:defaultValue="500" />
+
+        <SeekBarPreference
+            app:key="timing_double_tap_ms"
+            app:title="Multi-Tap Window (ms)"
+            app:summary="300 ms"
+            android:max="600"
+            app:min="150"
+            app:seekBarIncrement="25"
+            app:showSeekBarValue="true"
+            app:defaultValue="300" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Flashlight &amp; Doomscroll Tuning"
+        app:layout="@layout/preference_category_glassmorphic">
+
+        <SeekBarPreference
+            app:key="torch_strength_percent"
+            app:title="Flashlight Brightness (%)"
+            app:summary="100% (Android 13+ devices)"
+            android:max="100"
+            app:min="10"
+            app:seekBarIncrement="10"
+            app:showSeekBarValue="true"
+            app:defaultValue="100" />
+
+        <SeekBarPreference
+            app:key="torch_auto_off_min"
+            app:title="Flashlight Auto-Off Timer (minutes)"
+            app:summary="Disabled"
+            android:max="15"
+            app:min="0"
+            app:showSeekBarValue="true"
+            app:defaultValue="0" />
+
+        <SeekBarPreference
+            app:key="doomscroll_duration_ms"
+            app:title="Doomscroll Swipe Duration (ms)"
+            app:summary="250 ms"
+            android:max="600"
+            app:min="100"
+            app:seekBarIncrement="25"
+            app:showSeekBarValue="true"
+            app:defaultValue="250" />
+
+        <SeekBarPreference
+            app:key="doomscroll_distance_pct"
+            app:title="Doomscroll Swipe Distance (%)"
+            app:summary="60% of screen height"
+            android:max="85"
+            app:min="30"
+            app:seekBarIncrement="5"
+            app:showSeekBarValue="true"
+            app:defaultValue="60" />
+    </PreferenceCategory>
+</PreferenceScreen>
